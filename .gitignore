@@ -1,0 +1,37 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Local IDE/workspace metadata
+.metadata/
+.settings/
+.build_check/
+.agents/
+
+# Generated build artifacts
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+*.gcda
+*.gcno
+
+# Generated make fragments and object lists
+makefile
+objects.mk
+objects.list
+sources.mk
+subdir.mk
+
+# OS/editor noise
+Thumbs.db
+.DS_Store
+*.swp
+*.tmp
+*.bak
+*.orig
